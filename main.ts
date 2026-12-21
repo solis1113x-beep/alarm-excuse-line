@@ -14,3 +14,4 @@ if (excuse.includes("\n")) {
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", excuse + "\n", "utf8");
 console.log(excuse);
+console.log(`entry length: ${length} characters`);
